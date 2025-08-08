@@ -1,0 +1,725 @@
+{
+    "RateGroups": [
+        {
+            "Id": "61086405-f2b7-4117-a243-b2de00d1f7fa",
+            "Ordering": 1,
+            "SettlementType": "Manual",
+            "SettlementAction": "ChargeCreditCard",
+            "SettlementTrigger": "Start",
+            "SettlementOffset": "P0M-1DT0H0M0S",
+            "SettlementValue": 1.00,
+            "SettlementFlatValue": null,
+            "SettlementMaximumNights": null,
+            "SettlementMaximumTimeUnits": null,
+            "SettlementCurrencyCode": "GBP"
+        },
+        {
+            "Id": "7927619e-266a-47ae-83a1-b2df00bc269a",
+            "Ordering": 2,
+            "SettlementType": "Manual",
+            "SettlementAction": "ChargeCreditCard",
+            "SettlementTrigger": "Confirmation",
+            "SettlementOffset": "P0M0DT0H0M0S",
+            "SettlementValue": 1.00,
+            "SettlementFlatValue": null,
+            "SettlementMaximumNights": null,
+            "SettlementMaximumTimeUnits": null,
+            "SettlementCurrencyCode": "GBP"
+        }
+    ],
+    "Rates": [
+        {
+            "Id": "f681e6e0-5054-496e-9a0a-b2de00d1fa01",
+            "RateGroupId": "61086405-f2b7-4117-a243-b2de00d1f7fa",
+            "Ordering": 1,
+            "Name": {
+                "en-GB": "Standard Distributor Rate "
+            },
+            "Description": {
+                "en-GB": "Take advantage of our best and least restrictive publicly available rate, with the option to cancel up to 24 hours prior to arrival at no charge.\r\n\r\nCancelling the reservation after 24 hours prior to arrival (local time), or failing to show, up will result in a charge for the entire stay (including all taxes) being made to your credit/debit card. "
+            },
+            "IsPrivate": false,
+            "CurrencyCode": "GBP"
+        },
+        {
+            "Id": "b9f4ad8a-a9f5-4c78-bd39-b2df00baab53",
+            "RateGroupId": "7927619e-266a-47ae-83a1-b2df00bc269a",
+            "Ordering": 2,
+            "Name": {
+                "en-GB": "New Property Discount"
+            },
+            "Description": {
+                "en-GB": "We’ve just launched three new locations in the City of London — and to celebrate, here’s an exclusive discount just for you. when booking with Your Apartment directly. \r\n\r\nTerms for this rate\r\n\r\n- 15% off the best available rate\r\n- This rate is nonrefundable\r\n- Payment is due at the time of booking"
+            },
+            "IsPrivate": false,
+            "CurrencyCode": "GBP"
+        }
+    ],
+    "RoomCategoryAvailabilities": [
+        {
+            "RoomCategoryId": "4431a99a-c7eb-473b-88b8-b2df010ccc1b",
+            "AvailableRoomCount": 1,
+            "RoomOccupancyAvailabilities": [
+                {
+                    "Pricing": [
+                        {
+                            "RateId": "f681e6e0-5054-496e-9a0a-b2de00d1fa01",
+                            "Price": {
+                                "Total": {
+                                    "GBP": 513.00
+                                },
+                                "TotalAmount": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 513.00,
+                                        "NetValue": 427.50,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 85.50
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 427.50,
+                                                    "TaxValue": 85.50
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AveragePerNight": {
+                                    "GBP": 256.50
+                                },
+                                "AveragePerTimeUnit": {
+                                    "GBP": 256.50
+                                },
+                                "AverageAmountPerNight": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 256.50,
+                                        "NetValue": 213.75,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 42.75
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 213.75,
+                                                    "TaxValue": 42.75
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AverageAmountPerTimeUnit": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 256.50,
+                                        "NetValue": 213.75,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 42.75
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 213.75,
+                                                    "TaxValue": 42.75
+                                                }
+                                            ]
+                                        }
+                                    }
+                                }
+                            },
+                            "MaxPrice": {
+                                "Total": {
+                                    "GBP": 513.00
+                                },
+                                "TotalAmount": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 513.00,
+                                        "NetValue": 427.50,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 85.50
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 427.50,
+                                                    "TaxValue": 85.50
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AveragePerNight": {
+                                    "GBP": 256.50
+                                },
+                                "AveragePerTimeUnit": {
+                                    "GBP": 256.50
+                                },
+                                "AverageAmountPerNight": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 256.50,
+                                        "NetValue": 213.75,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 42.75
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 213.75,
+                                                    "TaxValue": 42.75
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AverageAmountPerTimeUnit": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 256.50,
+                                        "NetValue": 213.75,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 42.75
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 213.75,
+                                                    "TaxValue": 42.75
+                                                }
+                                            ]
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "RateId": "b9f4ad8a-a9f5-4c78-bd39-b2df00baab53",
+                            "Price": {
+                                "Total": {
+                                    "GBP": 436.05
+                                },
+                                "TotalAmount": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 436.05,
+                                        "NetValue": 363.37,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 72.68
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 363.37,
+                                                    "TaxValue": 72.68
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AveragePerNight": {
+                                    "GBP": 218.03
+                                },
+                                "AveragePerTimeUnit": {
+                                    "GBP": 218.03
+                                },
+                                "AverageAmountPerNight": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 218.03,
+                                        "NetValue": 181.69,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 36.34
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 181.69,
+                                                    "TaxValue": 36.34
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AverageAmountPerTimeUnit": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 218.03,
+                                        "NetValue": 181.69,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 36.34
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 181.69,
+                                                    "TaxValue": 36.34
+                                                }
+                                            ]
+                                        }
+                                    }
+                                }
+                            },
+                            "MaxPrice": {
+                                "Total": {
+                                    "GBP": 436.05
+                                },
+                                "TotalAmount": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 436.05,
+                                        "NetValue": 363.37,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 72.68
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 363.37,
+                                                    "TaxValue": 72.68
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AveragePerNight": {
+                                    "GBP": 218.03
+                                },
+                                "AveragePerTimeUnit": {
+                                    "GBP": 218.03
+                                },
+                                "AverageAmountPerNight": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 218.03,
+                                        "NetValue": 181.69,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 36.34
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 181.69,
+                                                    "TaxValue": 36.34
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AverageAmountPerTimeUnit": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 218.03,
+                                        "NetValue": 181.69,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 36.34
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 181.69,
+                                                    "TaxValue": 36.34
+                                                }
+                                            ]
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "AdultCount": 2,
+                    "ChildCount": 0,
+                    "OccupancyData": [
+                        {
+                            "AgeCategoryId": "948e1e45-a463-4dd0-b9d0-b2de00d1f9f0",
+                            "PersonCount": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "RoomCategoryId": "3e119a86-8048-4d66-92ab-b2df010cf17c",
+            "AvailableRoomCount": 2,
+            "RoomOccupancyAvailabilities": [
+                {
+                    "Pricing": [
+                        {
+                            "RateId": "f681e6e0-5054-496e-9a0a-b2de00d1fa01",
+                            "Price": {
+                                "Total": {
+                                    "GBP": 547.00
+                                },
+                                "TotalAmount": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 547.00,
+                                        "NetValue": 455.83,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 91.17
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 455.83,
+                                                    "TaxValue": 91.17
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AveragePerNight": {
+                                    "GBP": 273.50
+                                },
+                                "AveragePerTimeUnit": {
+                                    "GBP": 273.50
+                                },
+                                "AverageAmountPerNight": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 273.50,
+                                        "NetValue": 227.92,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 45.59
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 227.92,
+                                                    "TaxValue": 45.59
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AverageAmountPerTimeUnit": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 273.50,
+                                        "NetValue": 227.92,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 45.59
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 227.92,
+                                                    "TaxValue": 45.59
+                                                }
+                                            ]
+                                        }
+                                    }
+                                }
+                            },
+                            "MaxPrice": {
+                                "Total": {
+                                    "GBP": 547.00
+                                },
+                                "TotalAmount": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 547.00,
+                                        "NetValue": 455.83,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 91.17
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 455.83,
+                                                    "TaxValue": 91.17
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AveragePerNight": {
+                                    "GBP": 273.50
+                                },
+                                "AveragePerTimeUnit": {
+                                    "GBP": 273.50
+                                },
+                                "AverageAmountPerNight": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 273.50,
+                                        "NetValue": 227.92,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 45.59
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 227.92,
+                                                    "TaxValue": 45.59
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AverageAmountPerTimeUnit": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 273.50,
+                                        "NetValue": 227.92,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 45.59
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 227.92,
+                                                    "TaxValue": 45.59
+                                                }
+                                            ]
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "RateId": "b9f4ad8a-a9f5-4c78-bd39-b2df00baab53",
+                            "Price": {
+                                "Total": {
+                                    "GBP": 464.95
+                                },
+                                "TotalAmount": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 464.95,
+                                        "NetValue": 387.45,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 77.50
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 387.45,
+                                                    "TaxValue": 77.50
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AveragePerNight": {
+                                    "GBP": 232.48
+                                },
+                                "AveragePerTimeUnit": {
+                                    "GBP": 232.48
+                                },
+                                "AverageAmountPerNight": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 232.48,
+                                        "NetValue": 193.73,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 38.75
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 193.73,
+                                                    "TaxValue": 38.75
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AverageAmountPerTimeUnit": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 232.48,
+                                        "NetValue": 193.73,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 38.75
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 193.73,
+                                                    "TaxValue": 38.75
+                                                }
+                                            ]
+                                        }
+                                    }
+                                }
+                            },
+                            "MaxPrice": {
+                                "Total": {
+                                    "GBP": 464.95
+                                },
+                                "TotalAmount": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 464.95,
+                                        "NetValue": 387.45,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 77.50
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 387.45,
+                                                    "TaxValue": 77.50
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AveragePerNight": {
+                                    "GBP": 232.48
+                                },
+                                "AveragePerTimeUnit": {
+                                    "GBP": 232.48
+                                },
+                                "AverageAmountPerNight": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 232.48,
+                                        "NetValue": 193.73,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 38.75
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 193.73,
+                                                    "TaxValue": 38.75
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                "AverageAmountPerTimeUnit": {
+                                    "GBP": {
+                                        "Currency": "GBP",
+                                        "GrossValue": 232.48,
+                                        "NetValue": 193.73,
+                                        "TaxValues": [
+                                            {
+                                                "TaxRateCode": "UK-2022-20%",
+                                                "Value": 38.75
+                                            }
+                                        ],
+                                        "Breakdown": {
+                                            "Items": [
+                                                {
+                                                    "TaxRateCode": "UK-2022-20%",
+                                                    "NetValue": 193.73,
+                                                    "TaxValue": 38.75
+                                                }
+                                            ]
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "AdultCount": 2,
+                    "ChildCount": 0,
+                    "OccupancyData": [
+                        {
+                            "AgeCategoryId": "948e1e45-a463-4dd0-b9d0-b2de00d1f9f0",
+                            "PersonCount": 2
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "ViolatedRestrictions": null
+}

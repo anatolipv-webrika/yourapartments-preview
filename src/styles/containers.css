@@ -1,0 +1,55 @@
+.content_wrapper {
+  width: 100%;
+  max-width: calc(100% - 24px);
+  margin-left: auto;
+  margin-right: auto;
+
+  @media all and (min-width: 480px) {
+    max-width: calc(100% - 24px);
+  }
+
+  @media all and (min-width: 768px) {
+    max-width: calc(100% - 48px);
+  }
+
+  @media all and (min-width: 1024px) {
+    max-width: calc(100% - 96px);
+  }
+
+  @media all and (min-width: 1280px) {
+    max-width: calc(100% - 132px);
+  }
+
+  @media all and (min-width: 1440px) {
+    max-width: 1280px;
+  }
+
+  @media all and (min-width: 1920px) {
+    max-width: 1360x;
+  }
+}
+
+.content_wrapper_mobile-full {
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+
+  
+
+  @media all and (min-width: 1024px) {
+    max-width: calc(100% - 96px);
+  }
+
+  @media all and (min-width: 1280px) {
+    max-width: calc(100% - 132px);
+  }
+
+  @media all and (min-width: 1440px) {
+    max-width: 1280px;
+  }
+
+  @media all and (min-width: 1920px) {
+    max-width: 1360x;
+  }
+}

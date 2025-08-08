@@ -1,0 +1,29 @@
+.ul-list {
+  list-style-type: disc;
+  padding: 0;
+  margin: 0;
+}
+
+.rich-text-custom h4 {
+  color: rgb(67, 56, 47);
+  font-family: Canela-bold;
+  font-weight: 700;
+  font-size: 24px;
+}
+.rich-text-custom h3 {
+  color: rgb(67, 56, 47);
+  font-family: Canela-bold;
+  font-weight: 700;
+  font-size: 32px;
+}
+
+.rich-text-custom p > a {
+  color: rgb(67, 56, 47);
+  font-family: Calibre-regular;
+  text-decoration: underline;
+}
+
+.rich-text-custom a {
+  color: rgb(67, 56, 47);
+  font-family: Calibre-regular;
+}
